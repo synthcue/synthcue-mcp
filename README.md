@@ -2,6 +2,8 @@
 
 Connect **SynthCue Programmable Audio** (`-14 LUFS` broadcast audio, `@remotion/captions`, `.srt`/`.ass` subtitles, Partial Scene Cache, and SRT dubbing) to **any AI coding agent** in 15 seconds — zero manual JSON/TOML editing, 1-click browser authorization with per-minute Spend Caps.
 
+[![Watch 45s SynthCue Pipeline Demo](https://synthcue.com/media/synthcue-demo-poster.webp)](https://synthcue.com/#demo)
+
 ## 1-Click AI Agent Prompt
 
 Paste this directly into **Google Antigravity, Claude Code, Cursor, Codex CLI, Windsurf, VS Code, Cline, Roo Code, or OpenCode**:
