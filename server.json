@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.synthcue/mcp",
+  "title": "SynthCue Programmable Audio MCP",
+  "description": "Programmable TTS API: -14 LUFS audio, @remotion/captions, timelines & SRT dubbing.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/synthcue/synthcue-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.synthcue.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_SYNTHCUE_API_KEY (create at https://app.synthcue.com/keys)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
