@@ -1,5 +1,7 @@
 # SynthCue MCP — 1-Click Universal Installer
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-synthcue-synthcue-mcp-9ba8dbfc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-synthcue-synthcue-mcp-9ba8dbfc)
+
 Connect **SynthCue Programmable Audio** (`-14 LUFS` broadcast audio, `@remotion/captions`, `.srt`/`.ass` subtitles, Partial Scene Cache, and SRT dubbing) to **any AI coding agent** in 15 seconds — zero manual JSON/TOML editing, 1-click browser authorization with per-minute Spend Caps.
 
 [![Watch 45s SynthCue Pipeline Demo](https://synthcue.com/media/synthcue-demo-poster.webp)](https://synthcue.com/#demo)
